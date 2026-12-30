@@ -1,0 +1,43 @@
+[
+ {
+  "id": "craig-wright-day",
+  "status": "marked",
+  "name": "Craig Wright Day",
+  "about": "It falls on each region's day of jokes. In COPA v Wright (2024) the High Court of England and Wales ruled that Craig Wright, who claimed to be Satoshi Nakamoto, is not.",
+  "default": {
+   "gregorian_month_day": "04-01",
+   "satoshian": "M07-19",
+   "local_name": "April Fools' Day"
+  },
+  "exceptions": [
+   {
+    "gregorian_month_day": "12-28",
+    "satoshian": "M03-16",
+    "local_name": "Day of the Holy Innocents",
+    "regions": [
+     "AR",
+     "BO",
+     "CL",
+     "CO",
+     "CR",
+     "CU",
+     "DO",
+     "EC",
+     "ES",
+     "GT",
+     "HN",
+     "MX",
+     "NI",
+     "PA",
+     "PE",
+     "PR",
+     "PY",
+     "SV",
+     "UY",
+     "VE"
+    ]
+   }
+  ],
+  "source": "https://www.judiciary.uk/judgments/copa-v-wright/"
+ }
+]

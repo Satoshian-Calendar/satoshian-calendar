@@ -1,0 +1,37 @@
+[
+ {
+  "number": 1,
+  "name": "Satoshi",
+  "honours": "Satoshi Nakamoto",
+  "gregorian_start": "10-31",
+  "gregorian_end": "01-11"
+ },
+ {
+  "number": 2,
+  "name": "Finney",
+  "honours": "Hal Finney",
+  "gregorian_start": "01-12",
+  "gregorian_end": "03-25"
+ },
+ {
+  "number": 3,
+  "name": "Laszlo",
+  "honours": "Laszlo Hanyecz",
+  "gregorian_start": "03-26",
+  "gregorian_end": "06-06"
+ },
+ {
+  "number": 4,
+  "name": "Sassaman",
+  "honours": "Len Sassaman",
+  "gregorian_start": "06-07",
+  "gregorian_end": "08-18"
+ },
+ {
+  "number": 5,
+  "name": "Malmi",
+  "honours": "Martti Malmi",
+  "gregorian_start": "08-19",
+  "gregorian_end": "10-30"
+ }
+]

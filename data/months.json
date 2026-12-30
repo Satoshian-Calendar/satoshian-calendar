@@ -1,0 +1,138 @@
+[
+ {
+  "number": 1,
+  "name": "Wuille",
+  "honours": "Pieter Wuille",
+  "gregorian_start": "11-01",
+  "gregorian_end": "11-21",
+  "about": "Bitcoin Core developer and co-author of SegWit and Taproot."
+ },
+ {
+  "number": 2,
+  "name": "Dai",
+  "honours": "Wei Dai",
+  "gregorian_start": "11-22",
+  "gregorian_end": "12-12",
+  "about": "Described b-money in 1998, a proposal cited in the Bitcoin white paper."
+ },
+ {
+  "number": 3,
+  "name": "Szabo",
+  "honours": "Nick Szabo",
+  "gregorian_start": "12-13",
+  "gregorian_end": "01-02",
+  "about": "Designed bit gold, one of the closest ancestors of Bitcoin."
+ },
+ {
+  "number": 4,
+  "name": "Chaum",
+  "honours": "David Chaum",
+  "gregorian_start": "01-10",
+  "gregorian_end": "01-30",
+  "about": "Invented blind signatures and founded eCash, the first digital cash."
+ },
+ {
+  "number": 5,
+  "name": "Merkle",
+  "honours": "Ralph Merkle",
+  "gregorian_start": "01-31",
+  "gregorian_end": "02-20",
+  "about": "Invented the hash trees that let a block commit to all its transactions."
+ },
+ {
+  "number": 6,
+  "name": "Hughes",
+  "honours": "Eric Hughes",
+  "gregorian_start": "02-21",
+  "gregorian_end": "03-13",
+  "about": "Co-founded the cypherpunks and wrote A Cypherpunk's Manifesto, dated 9 March 1993."
+ },
+ {
+  "number": 7,
+  "name": "Back",
+  "honours": "Adam Back",
+  "gregorian_start": "03-14",
+  "gregorian_end": "04-03",
+  "about": "Announced Hashcash on 28 March 1997, the proof of work cited in the white paper."
+ },
+ {
+  "number": 8,
+  "name": "Kaminsky",
+  "honours": "Dan Kaminsky",
+  "gregorian_start": "04-04",
+  "gregorian_end": "04-24",
+  "about": "Security researcher who tried to break Bitcoin's code and came away impressed. He died on 23 April 2021."
+ },
+ {
+  "number": 9,
+  "name": "Haber",
+  "honours": "Stuart Haber",
+  "gregorian_start": "04-25",
+  "gregorian_end": "05-15",
+  "about": "Co-inventor, with Scott Stornetta, of the timestamping cited in the white paper."
+ },
+ {
+  "number": 10,
+  "name": "Zimmermann",
+  "honours": "Phil Zimmermann",
+  "gregorian_start": "05-16",
+  "gregorian_end": "06-05",
+  "about": "Released PGP in June 1991 and put strong encryption in everyone's hands."
+ },
+ {
+  "number": 11,
+  "name": "Stornetta",
+  "honours": "Scott Stornetta",
+  "gregorian_start": "06-06",
+  "gregorian_end": "06-26",
+  "about": "Co-inventor, with Stuart Haber, of the timestamping cited in the white paper."
+ },
+ {
+  "number": 12,
+  "name": "Van der Laan",
+  "honours": "Wladimir van der Laan",
+  "gregorian_start": "06-27",
+  "gregorian_end": "07-17",
+  "about": "Long-time lead maintainer of Bitcoin Core, after Gavin Andresen."
+ },
+ {
+  "number": 13,
+  "name": "Maxwell",
+  "honours": "Greg Maxwell",
+  "gregorian_start": "07-18",
+  "gregorian_end": "08-07",
+  "about": "Bitcoin Core developer who proposed CoinJoin and Confidential Transactions."
+ },
+ {
+  "number": 14,
+  "name": "Poon",
+  "honours": "Joseph Poon",
+  "gregorian_start": "08-08",
+  "gregorian_end": "08-28",
+  "about": "Co-author of the Lightning Network paper."
+ },
+ {
+  "number": 15,
+  "name": "Dryja",
+  "honours": "Thaddeus Dryja",
+  "gregorian_start": "08-29",
+  "gregorian_end": "09-18",
+  "about": "Co-author of the Lightning Network paper."
+ },
+ {
+  "number": 16,
+  "name": "Stark",
+  "honours": "Elizabeth Stark",
+  "gregorian_start": "09-19",
+  "gregorian_end": "10-09",
+  "about": "Co-founder of Lightning Labs."
+ },
+ {
+  "number": 17,
+  "name": "Antonopoulos",
+  "honours": "Andreas Antonopoulos",
+  "gregorian_start": "10-10",
+  "gregorian_end": "10-30",
+  "about": "Author of Mastering Bitcoin and teacher of a generation of bitcoiners."
+ }
+]

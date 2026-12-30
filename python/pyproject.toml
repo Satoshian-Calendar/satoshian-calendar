@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satoshian"
+version = "0.1.0"
+description = "Satoshian Calendar, a Bitcoin calendar: 17 months of 21 days, 5 seasons of 73, years counted from the Bitcoin white paper"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["bitcoin", "bitcoin-calendar", "calendar", "satoshi", "satoshi-nakamoto"]
+
+[project.scripts]
+satoshian = "satoshian:main"
+
+[tool.setuptools]
+py-modules = ["satoshian"]

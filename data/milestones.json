@@ -1,0 +1,202 @@
+[
+ {
+  "gregorian": "2008-10-31",
+  "satoshian": "AS0001-W",
+  "status": "holiday",
+  "name": "Whitepaper Day",
+  "about": "New Year. Satoshi Nakamoto sent the Bitcoin white paper to a cryptography mailing list. It was Satoshi's first public appearance, so the years are counted from here. The day belongs to no month.",
+  "source": "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html"
+ },
+ {
+  "gregorian": "2009-01-03",
+  "satoshian": "AS0001-G-1",
+  "status": "holiday",
+  "name": "Genesis Block",
+  "about": "Satoshi mined block 0 and left a newspaper headline about bank bailouts inside it. Its 50 BTC can never be spent. It opens Genesis Week.",
+  "source": "https://mempool.space/block/0"
+ },
+ {
+  "gregorian": "2009-01-09",
+  "satoshian": "AS0001-G-7",
+  "status": "marked",
+  "name": "Bitcoin v0.1 and Block 1",
+  "about": "Block 1 was mined six days after block 0, around the release of the first Bitcoin software. It closes Genesis Week.",
+  "source": "https://mempool.space/block/1"
+ },
+ {
+  "gregorian": "2009-01-10",
+  "satoshian": "AS0001-M04-01",
+  "status": "marked",
+  "name": "Running Bitcoin",
+  "about": "Hal Finney posted two words on Twitter: \"Running bitcoin\". It was 10 January where he lived, in California, and already 11 January in UTC. The community celebrates the 10th.",
+  "source": "https://cypher256.github.io/BitcoinArchive/participants/hal-finney"
+ },
+ {
+  "gregorian": "2009-01-12",
+  "satoshian": "AS0001-M04-03",
+  "status": "holiday",
+  "name": "First Transaction",
+  "about": "Satoshi sent 10 BTC to Hal Finney in block 170. Bitcoin moved from one person to another for the first time. Season 2, Finney, begins on this day.",
+  "source": "https://mempool.space/block/170"
+ },
+ {
+  "gregorian": "2009-10-05",
+  "satoshian": "AS0001-M16-17",
+  "status": "marked",
+  "name": "First Price",
+  "about": "New Liberty Standard published an exchange rate, worked out from the cost of electricity: 1,309.03 BTC for one dollar.",
+  "source": "https://www.bullionstar.com/blogs/ronan-manly/dawn-of-bitcoin-price-discovery-2009-2011-the-very-early-bitcoin-exchanges"
+ },
+ {
+  "gregorian": "2009-10-12",
+  "satoshian": "AS0001-M17-03",
+  "status": "marked",
+  "name": "First Sale",
+  "about": "Martti Malmi, who worked with Satoshi on the early software, sold 5,050 BTC for 5.02 dollars. It is the first known sale of bitcoin for dollars.",
+  "source": "https://bitcoinmagazine.com/markets/bitcoins-first-trade-now-worth-130-million"
+ },
+ {
+  "gregorian": "2010-05-22",
+  "satoshian": "AS0002-M10-07",
+  "status": "holiday",
+  "name": "Pizza Day",
+  "about": "Laszlo Hanyecz paid 10,000 BTC for two pizzas, worth about 41 dollars. It is the best-known early purchase made with bitcoin. Eat pizza.",
+  "source": "https://bitcointalk.org/index.php?topic=137.0"
+ },
+ {
+  "gregorian": "2010-12-12",
+  "satoshian": "AS0003-M02-21",
+  "status": "marked",
+  "name": "Satoshi's Last Post",
+  "about": "Satoshi wrote on the Bitcointalk forum for the last time. There was no goodbye, only a note about denial-of-service limits in version 0.3.19.",
+  "source": "https://bitcointalk.org/index.php?topic=2228.0"
+ },
+ {
+  "gregorian": "2011-02-09",
+  "satoshian": "AS0003-M05-10",
+  "status": "marked",
+  "name": "Dollar Parity",
+  "about": "One bitcoin was worth one dollar for the first time.",
+  "source": "https://en.bitcoin.it/wiki/2011"
+ },
+ {
+  "gregorian": "2011-04-23",
+  "satoshian": "AS0003-M08-20",
+  "status": "marked",
+  "name": "Satoshi's Farewell",
+  "about": "Satoshi told the developer Mike Hearn by email that they had moved on to other things. A later email to Gavin Andresen, dated 26 April, is also reported. The security researcher Dan Kaminsky died on this same date ten years later.",
+  "source": "https://cointelegraph.com/news/satoshi-nakamoto-final-email-revisited-after-13-years"
+ },
+ {
+  "gregorian": "2012-11-28",
+  "satoshian": "AS0005-M02-07",
+  "status": "marked",
+  "name": "First Halving",
+  "about": "At block 210,000 the reward for each new block fell from 50 to 25 BTC.",
+  "source": "https://mempool.space/block/210000"
+ },
+ {
+  "gregorian": "2013-12-18",
+  "satoshian": "AS0006-M03-06",
+  "status": "holiday",
+  "name": "HODL Day",
+  "about": "As the price crashed, a forum user called GameKyuubi posted \"I AM HODLING\". The typo became the creed of those who do not sell.",
+  "source": "https://bitcointalk.org/index.php?topic=375643.0"
+ },
+ {
+  "gregorian": "2014-08-28",
+  "satoshian": "AS0006-M14-21",
+  "status": "marked",
+  "name": "Hal Finney Remembrance",
+  "about": "Hal Finney died after five years with ALS. He had received the first transaction from Satoshi. His body is cryopreserved.",
+  "source": "https://www.metzdowd.com/pipermail/cryptography/2014-August/022644.html"
+ },
+ {
+  "gregorian": "2016-07-09",
+  "satoshian": "AS0008-M12-13",
+  "status": "marked",
+  "name": "Second Halving",
+  "about": "At block 420,000 the block reward fell from 25 to 12.5 BTC.",
+  "source": "https://mempool.space/block/420000"
+ },
+ {
+  "gregorian": "2017-08-24",
+  "satoshian": "AS0009-M14-17",
+  "status": "marked",
+  "name": "SegWit Activation",
+  "about": "At block 481,824 Segregated Witness took effect. It fixed transaction malleability and opened the way to Lightning.",
+  "source": "https://mempool.space/block/481824"
+ },
+ {
+  "gregorian": "2017-11-08",
+  "satoshian": "AS0010-M01-08",
+  "status": "marked",
+  "name": "No2X Day",
+  "about": "The backers of SegWit2x called off their plan to double the block size for lack of consensus. Companies and miners had not been able to impose a change on users.",
+  "source": "https://techcrunch.com/2017/11/08/segwit2x-backers-cancel-plans-for-bitcoin-hard-fork/"
+ },
+ {
+  "gregorian": "2018-03-15",
+  "satoshian": "AS0010-M07-02",
+  "status": "marked",
+  "name": "Lightning Day",
+  "about": "Lightning Labs released the first beta of its lnd software for real bitcoin. Instant, low-cost payments left the laboratory.",
+  "source": "https://lightning.engineering/posts/2018-03-15-lnd-beta"
+ },
+ {
+  "gregorian": "2020-05-11",
+  "satoshian": "AS0012-M09-17",
+  "status": "marked",
+  "name": "Third Halving",
+  "about": "At block 630,000 the block reward fell from 12.5 to 6.25 BTC.",
+  "source": "https://mempool.space/block/630000"
+ },
+ {
+  "gregorian": "2021-09-07",
+  "satoshian": "AS0013-M15-10",
+  "status": "marked",
+  "name": "El Salvador Day",
+  "about": "El Salvador became the first country to make bitcoin legal tender. Since a 2025 reform, accepting it is voluntary.",
+  "source": "https://cryptoslate.com/crypto-laws/el-salvador-bitcoin-law/"
+ },
+ {
+  "gregorian": "2021-11-14",
+  "satoshian": "AS0014-M01-14",
+  "status": "marked",
+  "name": "Taproot Activation",
+  "about": "At block 709,632 Taproot brought Schnorr signatures, more privacy and more flexible contracts.",
+  "source": "https://mempool.space/block/709632"
+ },
+ {
+  "gregorian": "2024-01-10",
+  "satoshian": "AS0016-M04-01",
+  "status": "marked",
+  "name": "Spot ETF Approval",
+  "about": "The US Securities and Exchange Commission approved the first spot bitcoin exchange-traded products. It falls on the same day as Running Bitcoin.",
+  "source": "https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023"
+ },
+ {
+  "gregorian": "2024-04-20",
+  "satoshian": "AS0016-M08-17",
+  "status": "marked",
+  "name": "Fourth Halving",
+  "about": "At block 840,000 the block reward fell from 6.25 to 3.125 BTC. It was just after midnight in UTC, and still 19 April in the Americas.",
+  "source": "https://mempool.space/block/840000"
+ },
+ {
+  "gregorian": "2025-03-06",
+  "satoshian": "AS0017-M06-14",
+  "status": "marked",
+  "name": "Strategic Reserve",
+  "about": "The United States created a Strategic Bitcoin Reserve by executive order.",
+  "source": "https://www.federalregister.gov/documents/2025/03/11/2025-03992/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile"
+ },
+ {
+  "gregorian": "2026-03-09",
+  "satoshian": "AS0018-M06-17",
+  "status": "marked",
+  "name": "Twenty Million",
+  "about": "The 20 millionth bitcoin was mined. Fewer than one million remain. It is also the date of A Cypherpunk's Manifesto, signed in 1993.",
+  "source": "https://www.theblock.co/news/ecosystems/2026-03-09-bitcoin-mined-supply-hits-20-million-btc-392660"
+ }
+]

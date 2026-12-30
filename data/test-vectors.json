@@ -1,0 +1,765 @@
+[
+ {
+  "gregorian": "2008-10-31",
+  "code": "AS0001-W",
+  "day_of_year": 1,
+  "season": 1,
+  "text": "Whitepaper Day 1 A.S."
+ },
+ {
+  "gregorian": "2009-01-03",
+  "code": "AS0001-G-1",
+  "day_of_year": 65,
+  "season": 1,
+  "text": "1 Genesis Week 1 A.S."
+ },
+ {
+  "gregorian": "2009-01-09",
+  "code": "AS0001-G-7",
+  "day_of_year": 71,
+  "season": 1,
+  "text": "7 Genesis Week 1 A.S."
+ },
+ {
+  "gregorian": "2009-01-10",
+  "code": "AS0001-M04-01",
+  "day_of_year": 72,
+  "season": 1,
+  "text": "1 Chaum 1 A.S."
+ },
+ {
+  "gregorian": "2009-01-12",
+  "code": "AS0001-M04-03",
+  "day_of_year": 74,
+  "season": 2,
+  "text": "3 Chaum 1 A.S."
+ },
+ {
+  "gregorian": "2009-10-05",
+  "code": "AS0001-M16-17",
+  "day_of_year": 340,
+  "season": 5,
+  "text": "17 Stark 1 A.S."
+ },
+ {
+  "gregorian": "2009-10-12",
+  "code": "AS0001-M17-03",
+  "day_of_year": 347,
+  "season": 5,
+  "text": "3 Antonopoulos 1 A.S."
+ },
+ {
+  "gregorian": "2009-10-30",
+  "code": "AS0001-M17-21",
+  "day_of_year": 365,
+  "season": 5,
+  "text": "21 Antonopoulos 1 A.S."
+ },
+ {
+  "gregorian": "2009-10-31",
+  "code": "AS0002-W",
+  "day_of_year": 1,
+  "season": 1,
+  "text": "Whitepaper Day 2 A.S."
+ },
+ {
+  "gregorian": "2010-05-22",
+  "code": "AS0002-M10-07",
+  "day_of_year": 204,
+  "season": 3,
+  "text": "7 Zimmermann 2 A.S."
+ },
+ {
+  "gregorian": "2010-12-12",
+  "code": "AS0003-M02-21",
+  "day_of_year": 43,
+  "season": 1,
+  "text": "21 Dai 3 A.S."
+ },
+ {
+  "gregorian": "2011-02-09",
+  "code": "AS0003-M05-10",
+  "day_of_year": 102,
+  "season": 2,
+  "text": "10 Merkle 3 A.S."
+ },
+ {
+  "gregorian": "2011-04-23",
+  "code": "AS0003-M08-20",
+  "day_of_year": 175,
+  "season": 3,
+  "text": "20 Kaminsky 3 A.S."
+ },
+ {
+  "gregorian": "2012-11-28",
+  "code": "AS0005-M02-07",
+  "day_of_year": 29,
+  "season": 1,
+  "text": "7 Dai 5 A.S."
+ },
+ {
+  "gregorian": "2013-12-18",
+  "code": "AS0006-M03-06",
+  "day_of_year": 49,
+  "season": 1,
+  "text": "6 Szabo 6 A.S."
+ },
+ {
+  "gregorian": "2014-08-28",
+  "code": "AS0006-M14-21",
+  "day_of_year": 302,
+  "season": 5,
+  "text": "21 Poon 6 A.S."
+ },
+ {
+  "gregorian": "2016-07-09",
+  "code": "AS0008-M12-13",
+  "day_of_year": 253,
+  "season": 4,
+  "text": "13 Van der Laan 8 A.S."
+ },
+ {
+  "gregorian": "2017-08-24",
+  "code": "AS0009-M14-17",
+  "day_of_year": 298,
+  "season": 5,
+  "text": "17 Poon 9 A.S."
+ },
+ {
+  "gregorian": "2017-11-08",
+  "code": "AS0010-M01-08",
+  "day_of_year": 9,
+  "season": 1,
+  "text": "8 Wuille 10 A.S."
+ },
+ {
+  "gregorian": "2018-03-15",
+  "code": "AS0010-M07-02",
+  "day_of_year": 136,
+  "season": 2,
+  "text": "2 Back 10 A.S."
+ },
+ {
+  "gregorian": "2020-05-11",
+  "code": "AS0012-M09-17",
+  "day_of_year": 194,
+  "season": 3,
+  "text": "17 Haber 12 A.S."
+ },
+ {
+  "gregorian": "2021-09-07",
+  "code": "AS0013-M15-10",
+  "day_of_year": 312,
+  "season": 5,
+  "text": "10 Dryja 13 A.S."
+ },
+ {
+  "gregorian": "2021-11-14",
+  "code": "AS0014-M01-14",
+  "day_of_year": 15,
+  "season": 1,
+  "text": "14 Wuille 14 A.S."
+ },
+ {
+  "gregorian": "2024-01-10",
+  "code": "AS0016-M04-01",
+  "day_of_year": 72,
+  "season": 1,
+  "text": "1 Chaum 16 A.S."
+ },
+ {
+  "gregorian": "2024-04-20",
+  "code": "AS0016-M08-17",
+  "day_of_year": 173,
+  "season": 3,
+  "text": "17 Kaminsky 16 A.S."
+ },
+ {
+  "gregorian": "2025-03-06",
+  "code": "AS0017-M06-14",
+  "day_of_year": 127,
+  "season": 2,
+  "text": "14 Hughes 17 A.S."
+ },
+ {
+  "gregorian": "2026-03-09",
+  "code": "AS0018-M06-17",
+  "day_of_year": 130,
+  "season": 2,
+  "text": "17 Hughes 18 A.S."
+ },
+ {
+  "gregorian": "2026-11-01",
+  "code": "AS0019-M01-01",
+  "day_of_year": 2,
+  "season": 1,
+  "text": "1 Wuille 19 A.S."
+ },
+ {
+  "gregorian": "2026-11-21",
+  "code": "AS0019-M01-21",
+  "day_of_year": 22,
+  "season": 1,
+  "text": "21 Wuille 19 A.S."
+ },
+ {
+  "gregorian": "2026-11-22",
+  "code": "AS0019-M02-01",
+  "day_of_year": 23,
+  "season": 1,
+  "text": "1 Dai 19 A.S."
+ },
+ {
+  "gregorian": "2026-12-12",
+  "code": "AS0019-M02-21",
+  "day_of_year": 43,
+  "season": 1,
+  "text": "21 Dai 19 A.S."
+ },
+ {
+  "gregorian": "2026-12-13",
+  "code": "AS0019-M03-01",
+  "day_of_year": 44,
+  "season": 1,
+  "text": "1 Szabo 19 A.S."
+ },
+ {
+  "gregorian": "2026-12-28",
+  "code": "AS0019-M03-16",
+  "day_of_year": 59,
+  "season": 1,
+  "text": "16 Szabo 19 A.S."
+ },
+ {
+  "gregorian": "2027-01-02",
+  "code": "AS0019-M03-21",
+  "day_of_year": 64,
+  "season": 1,
+  "text": "21 Szabo 19 A.S."
+ },
+ {
+  "gregorian": "2027-01-03",
+  "code": "AS0019-G-1",
+  "day_of_year": 65,
+  "season": 1,
+  "text": "1 Genesis Week 19 A.S."
+ },
+ {
+  "gregorian": "2027-01-09",
+  "code": "AS0019-G-7",
+  "day_of_year": 71,
+  "season": 1,
+  "text": "7 Genesis Week 19 A.S."
+ },
+ {
+  "gregorian": "2027-01-10",
+  "code": "AS0019-M04-01",
+  "day_of_year": 72,
+  "season": 1,
+  "text": "1 Chaum 19 A.S."
+ },
+ {
+  "gregorian": "2027-01-30",
+  "code": "AS0019-M04-21",
+  "day_of_year": 92,
+  "season": 2,
+  "text": "21 Chaum 19 A.S."
+ },
+ {
+  "gregorian": "2027-01-31",
+  "code": "AS0019-M05-01",
+  "day_of_year": 93,
+  "season": 2,
+  "text": "1 Merkle 19 A.S."
+ },
+ {
+  "gregorian": "2027-02-20",
+  "code": "AS0019-M05-21",
+  "day_of_year": 113,
+  "season": 2,
+  "text": "21 Merkle 19 A.S."
+ },
+ {
+  "gregorian": "2027-02-21",
+  "code": "AS0019-M06-01",
+  "day_of_year": 114,
+  "season": 2,
+  "text": "1 Hughes 19 A.S."
+ },
+ {
+  "gregorian": "2027-03-13",
+  "code": "AS0019-M06-21",
+  "day_of_year": 134,
+  "season": 2,
+  "text": "21 Hughes 19 A.S."
+ },
+ {
+  "gregorian": "2027-03-14",
+  "code": "AS0019-M07-01",
+  "day_of_year": 135,
+  "season": 2,
+  "text": "1 Back 19 A.S."
+ },
+ {
+  "gregorian": "2027-04-03",
+  "code": "AS0019-M07-21",
+  "day_of_year": 155,
+  "season": 3,
+  "text": "21 Back 19 A.S."
+ },
+ {
+  "gregorian": "2027-04-04",
+  "code": "AS0019-M08-01",
+  "day_of_year": 156,
+  "season": 3,
+  "text": "1 Kaminsky 19 A.S."
+ },
+ {
+  "gregorian": "2027-04-24",
+  "code": "AS0019-M08-21",
+  "day_of_year": 176,
+  "season": 3,
+  "text": "21 Kaminsky 19 A.S."
+ },
+ {
+  "gregorian": "2027-04-25",
+  "code": "AS0019-M09-01",
+  "day_of_year": 177,
+  "season": 3,
+  "text": "1 Haber 19 A.S."
+ },
+ {
+  "gregorian": "2027-05-15",
+  "code": "AS0019-M09-21",
+  "day_of_year": 197,
+  "season": 3,
+  "text": "21 Haber 19 A.S."
+ },
+ {
+  "gregorian": "2027-05-16",
+  "code": "AS0019-M10-01",
+  "day_of_year": 198,
+  "season": 3,
+  "text": "1 Zimmermann 19 A.S."
+ },
+ {
+  "gregorian": "2027-06-05",
+  "code": "AS0019-M10-21",
+  "day_of_year": 218,
+  "season": 3,
+  "text": "21 Zimmermann 19 A.S."
+ },
+ {
+  "gregorian": "2027-06-06",
+  "code": "AS0019-M11-01",
+  "day_of_year": 219,
+  "season": 3,
+  "text": "1 Stornetta 19 A.S."
+ },
+ {
+  "gregorian": "2027-06-26",
+  "code": "AS0019-M11-21",
+  "day_of_year": 239,
+  "season": 4,
+  "text": "21 Stornetta 19 A.S."
+ },
+ {
+  "gregorian": "2027-06-27",
+  "code": "AS0019-M12-01",
+  "day_of_year": 240,
+  "season": 4,
+  "text": "1 Van der Laan 19 A.S."
+ },
+ {
+  "gregorian": "2027-07-17",
+  "code": "AS0019-M12-21",
+  "day_of_year": 260,
+  "season": 4,
+  "text": "21 Van der Laan 19 A.S."
+ },
+ {
+  "gregorian": "2027-07-18",
+  "code": "AS0019-M13-01",
+  "day_of_year": 261,
+  "season": 4,
+  "text": "1 Maxwell 19 A.S."
+ },
+ {
+  "gregorian": "2027-08-07",
+  "code": "AS0019-M13-21",
+  "day_of_year": 281,
+  "season": 4,
+  "text": "21 Maxwell 19 A.S."
+ },
+ {
+  "gregorian": "2027-08-08",
+  "code": "AS0019-M14-01",
+  "day_of_year": 282,
+  "season": 4,
+  "text": "1 Poon 19 A.S."
+ },
+ {
+  "gregorian": "2027-08-28",
+  "code": "AS0019-M14-21",
+  "day_of_year": 302,
+  "season": 5,
+  "text": "21 Poon 19 A.S."
+ },
+ {
+  "gregorian": "2027-08-29",
+  "code": "AS0019-M15-01",
+  "day_of_year": 303,
+  "season": 5,
+  "text": "1 Dryja 19 A.S."
+ },
+ {
+  "gregorian": "2027-09-18",
+  "code": "AS0019-M15-21",
+  "day_of_year": 323,
+  "season": 5,
+  "text": "21 Dryja 19 A.S."
+ },
+ {
+  "gregorian": "2027-09-19",
+  "code": "AS0019-M16-01",
+  "day_of_year": 324,
+  "season": 5,
+  "text": "1 Stark 19 A.S."
+ },
+ {
+  "gregorian": "2027-10-09",
+  "code": "AS0019-M16-21",
+  "day_of_year": 344,
+  "season": 5,
+  "text": "21 Stark 19 A.S."
+ },
+ {
+  "gregorian": "2027-10-10",
+  "code": "AS0019-M17-01",
+  "day_of_year": 345,
+  "season": 5,
+  "text": "1 Antonopoulos 19 A.S."
+ },
+ {
+  "gregorian": "2027-10-30",
+  "code": "AS0019-M17-21",
+  "day_of_year": 365,
+  "season": 5,
+  "text": "21 Antonopoulos 19 A.S."
+ },
+ {
+  "gregorian": "2027-11-01",
+  "code": "AS0020-M01-01",
+  "day_of_year": 2,
+  "season": 1,
+  "text": "1 Wuille 20 A.S."
+ },
+ {
+  "gregorian": "2027-11-21",
+  "code": "AS0020-M01-21",
+  "day_of_year": 22,
+  "season": 1,
+  "text": "21 Wuille 20 A.S."
+ },
+ {
+  "gregorian": "2027-11-22",
+  "code": "AS0020-M02-01",
+  "day_of_year": 23,
+  "season": 1,
+  "text": "1 Dai 20 A.S."
+ },
+ {
+  "gregorian": "2027-12-12",
+  "code": "AS0020-M02-21",
+  "day_of_year": 43,
+  "season": 1,
+  "text": "21 Dai 20 A.S."
+ },
+ {
+  "gregorian": "2027-12-13",
+  "code": "AS0020-M03-01",
+  "day_of_year": 44,
+  "season": 1,
+  "text": "1 Szabo 20 A.S."
+ },
+ {
+  "gregorian": "2028-01-02",
+  "code": "AS0020-M03-21",
+  "day_of_year": 64,
+  "season": 1,
+  "text": "21 Szabo 20 A.S."
+ },
+ {
+  "gregorian": "2028-01-03",
+  "code": "AS0020-G-1",
+  "day_of_year": 65,
+  "season": 1,
+  "text": "1 Genesis Week 20 A.S."
+ },
+ {
+  "gregorian": "2028-01-09",
+  "code": "AS0020-G-7",
+  "day_of_year": 71,
+  "season": 1,
+  "text": "7 Genesis Week 20 A.S."
+ },
+ {
+  "gregorian": "2028-01-10",
+  "code": "AS0020-M04-01",
+  "day_of_year": 72,
+  "season": 1,
+  "text": "1 Chaum 20 A.S."
+ },
+ {
+  "gregorian": "2028-01-30",
+  "code": "AS0020-M04-21",
+  "day_of_year": 92,
+  "season": 2,
+  "text": "21 Chaum 20 A.S."
+ },
+ {
+  "gregorian": "2028-01-31",
+  "code": "AS0020-M05-01",
+  "day_of_year": 93,
+  "season": 2,
+  "text": "1 Merkle 20 A.S."
+ },
+ {
+  "gregorian": "2028-02-20",
+  "code": "AS0020-M05-21",
+  "day_of_year": 113,
+  "season": 2,
+  "text": "21 Merkle 20 A.S."
+ },
+ {
+  "gregorian": "2028-02-21",
+  "code": "AS0020-N",
+  "day_of_year": 114,
+  "season": 2,
+  "text": "Nonce Day 20 A.S."
+ },
+ {
+  "gregorian": "2028-02-22",
+  "code": "AS0020-M06-01",
+  "day_of_year": 115,
+  "season": 2,
+  "text": "1 Hughes 20 A.S."
+ },
+ {
+  "gregorian": "2028-02-28",
+  "code": "AS0020-M06-07",
+  "day_of_year": 121,
+  "season": 2,
+  "text": "7 Hughes 20 A.S."
+ },
+ {
+  "gregorian": "2028-02-29",
+  "code": "AS0020-M06-08",
+  "day_of_year": 122,
+  "season": 2,
+  "text": "8 Hughes 20 A.S."
+ },
+ {
+  "gregorian": "2028-03-01",
+  "code": "AS0020-M06-09",
+  "day_of_year": 123,
+  "season": 2,
+  "text": "9 Hughes 20 A.S."
+ },
+ {
+  "gregorian": "2028-03-13",
+  "code": "AS0020-M06-21",
+  "day_of_year": 135,
+  "season": 2,
+  "text": "21 Hughes 20 A.S."
+ },
+ {
+  "gregorian": "2028-03-14",
+  "code": "AS0020-M07-01",
+  "day_of_year": 136,
+  "season": 2,
+  "text": "1 Back 20 A.S."
+ },
+ {
+  "gregorian": "2028-04-03",
+  "code": "AS0020-M07-21",
+  "day_of_year": 156,
+  "season": 3,
+  "text": "21 Back 20 A.S."
+ },
+ {
+  "gregorian": "2028-04-04",
+  "code": "AS0020-M08-01",
+  "day_of_year": 157,
+  "season": 3,
+  "text": "1 Kaminsky 20 A.S."
+ },
+ {
+  "gregorian": "2028-04-24",
+  "code": "AS0020-M08-21",
+  "day_of_year": 177,
+  "season": 3,
+  "text": "21 Kaminsky 20 A.S."
+ },
+ {
+  "gregorian": "2028-04-25",
+  "code": "AS0020-M09-01",
+  "day_of_year": 178,
+  "season": 3,
+  "text": "1 Haber 20 A.S."
+ },
+ {
+  "gregorian": "2028-05-15",
+  "code": "AS0020-M09-21",
+  "day_of_year": 198,
+  "season": 3,
+  "text": "21 Haber 20 A.S."
+ },
+ {
+  "gregorian": "2028-05-16",
+  "code": "AS0020-M10-01",
+  "day_of_year": 199,
+  "season": 3,
+  "text": "1 Zimmermann 20 A.S."
+ },
+ {
+  "gregorian": "2028-06-05",
+  "code": "AS0020-M10-21",
+  "day_of_year": 219,
+  "season": 3,
+  "text": "21 Zimmermann 20 A.S."
+ },
+ {
+  "gregorian": "2028-06-06",
+  "code": "AS0020-M11-01",
+  "day_of_year": 220,
+  "season": 3,
+  "text": "1 Stornetta 20 A.S."
+ },
+ {
+  "gregorian": "2028-06-26",
+  "code": "AS0020-M11-21",
+  "day_of_year": 240,
+  "season": 4,
+  "text": "21 Stornetta 20 A.S."
+ },
+ {
+  "gregorian": "2028-06-27",
+  "code": "AS0020-M12-01",
+  "day_of_year": 241,
+  "season": 4,
+  "text": "1 Van der Laan 20 A.S."
+ },
+ {
+  "gregorian": "2028-07-17",
+  "code": "AS0020-M12-21",
+  "day_of_year": 261,
+  "season": 4,
+  "text": "21 Van der Laan 20 A.S."
+ },
+ {
+  "gregorian": "2028-07-18",
+  "code": "AS0020-M13-01",
+  "day_of_year": 262,
+  "season": 4,
+  "text": "1 Maxwell 20 A.S."
+ },
+ {
+  "gregorian": "2028-08-07",
+  "code": "AS0020-M13-21",
+  "day_of_year": 282,
+  "season": 4,
+  "text": "21 Maxwell 20 A.S."
+ },
+ {
+  "gregorian": "2028-08-08",
+  "code": "AS0020-M14-01",
+  "day_of_year": 283,
+  "season": 4,
+  "text": "1 Poon 20 A.S."
+ },
+ {
+  "gregorian": "2028-08-28",
+  "code": "AS0020-M14-21",
+  "day_of_year": 303,
+  "season": 5,
+  "text": "21 Poon 20 A.S."
+ },
+ {
+  "gregorian": "2028-08-29",
+  "code": "AS0020-M15-01",
+  "day_of_year": 304,
+  "season": 5,
+  "text": "1 Dryja 20 A.S."
+ },
+ {
+  "gregorian": "2028-09-18",
+  "code": "AS0020-M15-21",
+  "day_of_year": 324,
+  "season": 5,
+  "text": "21 Dryja 20 A.S."
+ },
+ {
+  "gregorian": "2028-09-19",
+  "code": "AS0020-M16-01",
+  "day_of_year": 325,
+  "season": 5,
+  "text": "1 Stark 20 A.S."
+ },
+ {
+  "gregorian": "2028-10-09",
+  "code": "AS0020-M16-21",
+  "day_of_year": 345,
+  "season": 5,
+  "text": "21 Stark 20 A.S."
+ },
+ {
+  "gregorian": "2028-10-10",
+  "code": "AS0020-M17-01",
+  "day_of_year": 346,
+  "season": 5,
+  "text": "1 Antonopoulos 20 A.S."
+ },
+ {
+  "gregorian": "2028-10-30",
+  "code": "AS0020-M17-21",
+  "day_of_year": 366,
+  "season": 5,
+  "text": "21 Antonopoulos 20 A.S."
+ },
+ {
+  "gregorian": "2028-10-31",
+  "code": "AS0021-W",
+  "day_of_year": 1,
+  "season": 1,
+  "text": "Whitepaper Day 21 A.S."
+ },
+ {
+  "gregorian": "2100-02-21",
+  "code": "AS0092-M06-01",
+  "day_of_year": 114,
+  "season": 2,
+  "text": "1 Hughes 92 A.S."
+ },
+ {
+  "gregorian": "2100-02-28",
+  "code": "AS0092-M06-08",
+  "day_of_year": 121,
+  "season": 2,
+  "text": "8 Hughes 92 A.S."
+ },
+ {
+  "gregorian": "2100-03-01",
+  "code": "AS0092-M06-09",
+  "day_of_year": 122,
+  "season": 2,
+  "text": "9 Hughes 92 A.S."
+ },
+ {
+  "gregorian": "2100-10-31",
+  "code": "AS0093-W",
+  "day_of_year": 1,
+  "season": 1,
+  "text": "Whitepaper Day 93 A.S."
+ }
+]
